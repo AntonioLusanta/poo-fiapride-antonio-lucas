@@ -46,16 +46,16 @@ public class Console {
         System.out.println("vvv--- Armazenamento acrescentado: " + gigas + " GigaBytes. Armazenamento atual: " + this.armazenamentoGB);
     }
 
-    public void baixarJogo(double gigas) {
-        if (gigas <= 0) {
+    public void baixarJogo(Jogo jogo) {
+        if (jogo.getTamanhoGB() <= 0) {
             System.out.println("xxx--- Não foi adicionado nenhum jogo");
             return;
         }
-        if (gigas > this.armazenamentoGB) {
+        if (jogo.getTamanhoGB() > this.armazenamentoGB) {
             System.out.println("xxx--- Capacidade de armazenamento excedida, acrescente espaço de armazenamento");
             return;
         }
-        this.armazenamentoGB -= gigas;
-        System.out.println("vvv--- Download de jogo completo. Divirta-se! Armazenamento atual: " + this.armazenamentoGB);
+        this.armazenamentoGB -= jogo.getTamanhoGB();
+        System.out.println("vvv--- Download de " + jogo.getNome() + " completo. Divirta-se! Armazenamento atual: " + this.armazenamentoGB);
     }
 }
