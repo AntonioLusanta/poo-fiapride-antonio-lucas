@@ -1,6 +1,6 @@
 package br.com.fiapride.model;
 
-public class Veiculo {
+public abstract class Veiculo {
 
     private String placa;
     private String modelo;
@@ -39,4 +39,6 @@ public class Veiculo {
 
     public double getNivelCombustivel() { return this.nivelCombustivel; }
     private void setNivelCombustivel(double nivelCombustivel) { this.nivelCombustivel = nivelCombustivel; }
+
+    public abstract void exibirTipo();
 }

@@ -13,6 +13,11 @@ public class Carro extends Veiculo {
     private void setCapacidadePassageiros(int capacidadePassageiros) { this.capacidadePassageiros = capacidadePassageiros; }
 
     @Override
+    public void exibirTipo() {
+        System.out.println("Sou um Carro");
+    }
+
+    @Override
     public String calcularAutonomia() {
         double kmRestante = this.getNivelCombustivel() * 10.0;
         return "Autonomia: " + kmRestante + " km (Consumo de 10 km/l).";

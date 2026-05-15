@@ -10,4 +10,9 @@ public class ConsoleDeMesa extends Console {
     }
 
     public boolean isSuporta4K() { return this.suporta4K; }
+
+    @Override
+    public void exibirTipo() {
+        System.out.println("Sou um Console de Mesa");
+    }
 }

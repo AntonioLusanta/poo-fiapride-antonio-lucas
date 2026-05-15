@@ -1,6 +1,6 @@
 package br.com.fiapride.model;
 
-public class Console {
+public abstract class Console {
 
     private String fabricante;
     private String geracao;
@@ -58,4 +58,6 @@ public class Console {
         this.armazenamentoGB -= jogo.getTamanhoGB();
         System.out.println("vvv--- Download de " + jogo.getNome() + " completo. Divirta-se! Armazenamento atual: " + this.armazenamentoGB);
     }
+
+    public abstract void exibirTipo();
 }

@@ -14,9 +14,9 @@ public class SistemaPrincipal {
         frota.add(new Carro("ABC-1234", "Honda Civic"));
         frota.add(new Moto("DEF-5678", "Honda CG 160"));
 
-        System.out.println("--- RELATÓRIO DE AUTONOMIA DA FROTA ---");
+        System.out.println("--- RELATÓRIO DA FROTA ---");
         for (Veiculo veiculo : frota) {
-            System.out.println("Veículo: " + veiculo.getModelo());
+            veiculo.exibirTipo();
             veiculo.abastecer(50);
             System.out.println(veiculo.calcularAutonomia());
             System.out.println("---------------------------------------");
