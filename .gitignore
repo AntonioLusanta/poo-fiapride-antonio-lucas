@@ -1,0 +1,24 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Astah lock
+*.asta.lock
