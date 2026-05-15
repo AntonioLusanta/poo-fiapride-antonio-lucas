@@ -4,6 +4,7 @@ public class Veiculo {
 
     private String placa;
     private String modelo;
+    private double nivelCombustivel;
 
     public Veiculo(String placa, String modelo) {
         this.setPlaca(placa);
@@ -27,4 +28,15 @@ public class Veiculo {
             System.out.println("Erro de Validação: A placa informada é inválida!");
         }
     }
+
+    public String calcularAutonomia() {
+        return "Autonomia não definida para um veículo genérico.";
+    }
+
+    public void abastecer(int quantidade) {
+        this.setNivelCombustivel(this.getNivelCombustivel() + quantidade);
+    }
+
+    public double getNivelCombustivel() { return this.nivelCombustivel; }
+    private void setNivelCombustivel(double nivelCombustivel) { this.nivelCombustivel = nivelCombustivel; }
 }

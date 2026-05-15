@@ -4,10 +4,16 @@ public class Moto extends Veiculo {
 
     private boolean isEletrica;
 
-    public Moto(String placa, String modelo, boolean isEletrica) {
+    public Moto(String placa, String modelo) {
         super(placa, modelo);
-        this.isEletrica = isEletrica;
     }
 
+    public void setIsEletrica(boolean isEletrica) { this.isEletrica = isEletrica; }
     public boolean isEletrica() { return this.isEletrica; }
+
+    @Override
+    public String calcularAutonomia() {
+        double kmRestante = this.getNivelCombustivel() * 35.0;
+        return "Autonomia: " + kmRestante + " km (Consumo de 35 km/l).";
+    }
 }

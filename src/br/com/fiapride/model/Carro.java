@@ -4,11 +4,17 @@ public class Carro extends Veiculo {
 
     private int capacidadePassageiros;
 
-    public Carro(String placa, String modelo, int capacidadePassageiros) {
+    public Carro(String placa, String modelo) {
         super(placa, modelo);
-        this.setCapacidadePassageiros(capacidadePassageiros);
+        this.setCapacidadePassageiros(4);
     }
 
     public int getCapacidadePassageiros() { return this.capacidadePassageiros; }
     private void setCapacidadePassageiros(int capacidadePassageiros) { this.capacidadePassageiros = capacidadePassageiros; }
+
+    @Override
+    public String calcularAutonomia() {
+        double kmRestante = this.getNivelCombustivel() * 10.0;
+        return "Autonomia: " + kmRestante + " km (Consumo de 10 km/l).";
+    }
 }
